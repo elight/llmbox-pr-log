@@ -1,0 +1,1 @@
+2026-12-02T14:50:49Z merged 187 'test(runner): exit 77 is a skip — the fast tier stops asserting /home/evan exists' 015d11db (card t_49ab8efc) | merged 188 'feat(backup): exclude plugin staging, tmp_pack, hub index-cache, plugin .git (with unpushed guard)' 15a0576b (cards t_3198e94f + t_2cdb9afc)
